@@ -1,0 +1,11 @@
+name: gkj
+on: 
+ workflow_dispatch:
+
+jobs:
+  govind:
+   runs-on: ubuntu-latest
+   steps:
+     - name: greeting
+       run: echo "hello world"
+   
